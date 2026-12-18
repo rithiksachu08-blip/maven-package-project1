@@ -50,7 +50,7 @@
         <repository>
             <id>github</id>
             <name>GitHub Packages</name>
-            <url>https://maven.pkg.github.com/irfaanpk/maven-package-project1</url>
+            <url>https://maven.pkg.github.com/rithiksachu08-blip/maven-package-project1</url>
         </repository>
 
     </distributionManagement>
